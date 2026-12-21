@@ -1,0 +1,43 @@
+body {
+    font-family: Arial;
+}
+
+.container {
+    border: 2px solid gray;
+    padding: 5px;
+    height: 200px;
+}
+
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 15px;
+}
+
+span {
+    display: inline;
+    color: red;
+}
+
+nav a {
+    display: inline-block;
+    background-color: lightblue;
+    color: black;
+    padding: 8px;
+    margin: 5px;
+    text-decoration: none;
+}
+
+.menu a {
+    float: left;
+    background-color: lightgreen;
+    color: black;
+    padding: 8px;
+    margin: 5px;
+    text-decoration: none;
+}
+
+.content {
+    clear: both;
+}
