@@ -1,0 +1,110 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    margin: 30px auto;
+    overflow: hidden;
+}
+
+/* Header */
+.header {
+    background-color: #333;
+    color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 32px;
+}
+
+/* Food Boxes */
+.box1,
+.box2,
+.box3,
+.box4 {
+    display: inline-block;
+    width: 22%;
+    background-color: white;
+    margin: 10px;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    vertical-align: top;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.box1:hover,
+.box2:hover,
+.box3:hover,
+.box4:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Food Images */
+.box1 img,
+.box2 img,
+.box3 img,
+.box4 img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Food Name */
+h2 {
+    color: #333;
+    margin: 12px 0;
+}
+
+/* Price */
+p {
+    font-size: 16px;
+    margin: 12px 0;
+    color: green;
+}
+
+del {
+    color: red;
+    margin-left: 5px;
+}
+
+/* Buttons */
+button {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 10px 12px;
+    margin: 5px 2px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: #cc3300;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
