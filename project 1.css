@@ -1,9 +1,4 @@
-/* ==================================
-   ASHISH MOVIEZONE WEBSITE
-   Premium Black, Red & Purple Theme
-================================== */
 
-/* COLOR SETTINGS */
 :root {
     --background: #101014;
     --header: #08080B;
@@ -17,7 +12,6 @@
     --border: #30303A;
 }
 
-/* BASIC STYLING */
 * {
     margin: 0;
     padding: 0;
@@ -34,8 +28,6 @@ body {
     font-family: Arial, sans-serif;
 }
 
-
-/* HEADER */
 header {
     display: flex;
     justify-content: space-between;
@@ -70,8 +62,6 @@ nav a:hover {
     color: var(--hover);
 }
 
-
-/* HOME SECTION */
 .hero {
     min-height: 380px;
 
@@ -98,7 +88,6 @@ nav a:hover {
     line-height: 1.6;
 }
 
-/* MAIN BUTTON */
 .main-btn {
     display: inline-block;
 
@@ -118,8 +107,6 @@ nav a:hover {
     transform: translateY(-3px);
 }
 
-
-/* CATEGORY SECTION */
 .categories {
     padding: 35px 50px;
 }
@@ -153,8 +140,6 @@ nav a:hover {
     transform: translateY(-3px);
 }
 
-
-/* MOVIE AND DRAMA SECTIONS */
 .movies {
     padding: 35px 50px;
 }
@@ -166,18 +151,14 @@ nav a:hover {
     padding-left: 12px;
 }
 
-/* K-DRAMA HEADING */
 .k-title {
     border-left-color: var(--purple);
 }
 
-/* PAKISTANI DRAMA HEADING */
 .pak-title {
     border-left-color: var(--green);
 }
 
-
-/* MOVIE GRID */
 .movie-container {
     display: grid;
 
@@ -186,8 +167,6 @@ nav a:hover {
     gap: 25px;
 }
 
-
-/* MOVIE CARDS */
 .movie-card {
     background-color: var(--card);
 
@@ -211,8 +190,6 @@ nav a:hover {
     box-shadow: 0 10px 25px rgba(229, 9, 20, 0.20);
 }
 
-
-/* POSTER IMAGES */
 .movie-card img {
     width: 100%;
     height: 280px;
@@ -228,8 +205,6 @@ nav a:hover {
     transform: scale(1.03);
 }
 
-
-/* MOVIE TITLES */
 .movie-card h3 {
     color: var(--text);
 
@@ -238,8 +213,6 @@ nav a:hover {
     margin: 18px 5px 8px;
 }
 
-
-/* MOVIE DESCRIPTION */
 .movie-card p {
     color: var(--secondary);
 
@@ -248,8 +221,6 @@ nav a:hover {
     margin-bottom: 18px;
 }
 
-
-/* CARD BUTTONS */
 .movie-card button {
     background-color: var(--primary);
 
@@ -270,8 +241,6 @@ nav a:hover {
     transform: scale(1.05);
 }
 
-
-/* K-DRAMA CARD HOVER */
 #kdrama .movie-card:hover {
     border-color: var(--purple);
 
@@ -285,9 +254,6 @@ nav a:hover {
 #kdrama .movie-card button:hover {
     background-color: #B77BD1;
 }
-
-
-/* PAKISTANI DRAMA CARD HOVER */
 #pakdrama .movie-card:hover {
     border-color: var(--green);
 
@@ -302,8 +268,6 @@ nav a:hover {
     background-color: #20B99A;
 }
 
-
-/* ABOUT SECTION */
 .about {
     padding: 50px;
 
@@ -334,8 +298,6 @@ nav a:hover {
     margin: auto;
 }
 
-
-/* FOOTER */
 footer {
     background-color: var(--header);
 
@@ -361,8 +323,6 @@ footer p {
     line-height: 1.8;
 }
 
-
-/* TABLET RESPONSIVE */
 @media (max-width: 900px) {
 
     .movie-container {
@@ -378,8 +338,6 @@ footer p {
     }
 }
 
-
-/* MOBILE RESPONSIVE */
 @media (max-width: 600px) {
 
     header {
