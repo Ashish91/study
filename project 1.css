@@ -147,16 +147,6 @@ nav a:hover {
 .section-title {
     font-size: 28px;
     margin-bottom: 25px;
-    border-left: 5px solid var(--primary);
-    padding-left: 12px;
-}
-
-.k-title {
-    border-left-color: var(--purple);
-}
-
-.pak-title {
-    border-left-color: var(--green);
 }
 
 .movie-container {
